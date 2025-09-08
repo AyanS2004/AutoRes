@@ -1,0 +1,38 @@
+# Chrome debug
+.chrome_debug/
+
+# Logs
+logs/
+server_logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# Databases
+*.db
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Excel/temporary data files
+*.xlsx
+*.xls
+*.csv

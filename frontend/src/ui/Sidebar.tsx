@@ -17,23 +17,25 @@ export const Sidebar: React.FC<SidebarProps> = ({ currentPath, onNavigate }) => 
   ]
 
   return (
-    <div className="sidebar">
+    <aside className="sidebar">
       <div className="brand">
         <div className="dot" />
         GCC Extractor
       </div>
-      <nav className="nav">
-        {navItems.map((item) => (
-          <button
-            key={item.path}
-            className={`nav-item ${currentPath === item.path ? 'active' : ''}`}
-            onClick={() => onNavigate(item.path)}
-          >
-            <span>{item.icon}</span>
-            <span>{item.label}</span>
-          </button>
-        ))}
-      </nav>
-    </div>
+      <div className="sidebar-content">
+        <nav className="sidebar-nav">
+          {navItems.map((item) => (
+            <button
+              key={item.path}
+              className={`sidebar-nav-item ${currentPath === item.path ? 'active' : ''}`}
+              onClick={() => onNavigate(item.path)}
+            >
+              <span>{item.icon}</span>
+              <span>{item.label}</span>
+            </button>
+          ))}
+        </nav>
+      </div>
+    </aside>
   )
 }
