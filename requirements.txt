@@ -1,0 +1,6 @@
+fastapi==0.114.2
+uvicorn[standard]==0.30.6
+pandas==2.2.2
+openpyxl==3.1.5
+selenium==4.23.1
+python-multipart==0.0.9

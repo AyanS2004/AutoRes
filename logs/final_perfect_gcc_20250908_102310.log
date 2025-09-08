@@ -1,0 +1,33 @@
+2025-09-08 10:23:10,054 - INFO - Final Perfect GCC database initialized
+2025-09-08 10:23:10,054 - INFO - FINAL PERFECT GCC EXTRACTOR INITIALIZED - Session: FINAL_PERFECT_GCC_20250908_102310_9050573F
+2025-09-08 10:23:10,055 - INFO - Initializing Chrome debug session connection...
+2025-09-08 10:23:25,756 - INFO - Chrome session established with optimized configuration
+2025-09-08 10:23:25,844 - WARNING - Some fields not found in headers, will be skipped: ['company_name', 'revenue', 'gbs', 'global_gcc_units', 'global_gcc_locations', 'global_gcc_headcount', 'india_gcc_units', 'gcc_locations_india', 'city_bangalore', 'city_hyderabad', 'city_pune', 'city_chennai', 'city_mumbai', 'city_delhi_ncr', 'city_others', 'total_functions', 'gcc_functions', 'function_finance', 'function_hr', 'function_it', 'function_procurement', 'function_operations', 'function_rd', 'function_technology', 'function_marketing', 'function_others', 'total_india_headcount']
+2025-09-08 10:23:25,845 - INFO - Processing field industries from beginning
+2025-09-08 10:23:25,879 - INFO - Processing field revenue from beginning
+2025-09-08 10:23:25,916 - INFO - Processing field gbs from beginning
+2025-09-08 10:23:25,947 - INFO - Processing field global_gcc_units from beginning
+2025-09-08 10:23:26,007 - WARNING - Could not find Bizmatics for locations, starting from beginning
+2025-09-08 10:23:26,038 - INFO - Processing field global_gcc_headcount from beginning
+2025-09-08 10:23:26,070 - INFO - Processing field india_gcc_units from beginning
+2025-09-08 10:23:26,100 - INFO - Processing field gcc_locations_india from beginning
+2025-09-08 10:23:26,134 - INFO - Processing field city_bangalore from beginning
+2025-09-08 10:23:26,168 - INFO - Processing field city_hyderabad from beginning
+2025-09-08 10:23:26,197 - INFO - Processing field city_pune from beginning
+2025-09-08 10:23:26,230 - INFO - Processing field city_chennai from beginning
+2025-09-08 10:23:26,262 - INFO - Processing field city_mumbai from beginning
+2025-09-08 10:23:26,295 - INFO - Processing field city_delhi_ncr from beginning
+2025-09-08 10:23:26,327 - INFO - Processing field city_others from beginning
+2025-09-08 10:23:26,370 - INFO - Processing field total_functions from beginning
+2025-09-08 10:23:26,418 - INFO - Processing field gcc_functions from beginning
+2025-09-08 10:23:26,449 - INFO - Processing field function_finance from beginning
+2025-09-08 10:23:26,484 - INFO - Processing field function_hr from beginning
+2025-09-08 10:23:26,532 - INFO - Processing field function_it from beginning
+2025-09-08 10:23:26,572 - INFO - Processing field function_procurement from beginning
+2025-09-08 10:23:26,609 - INFO - Processing field function_operations from beginning
+2025-09-08 10:23:26,648 - INFO - Processing field function_rd from beginning
+2025-09-08 10:23:26,686 - INFO - Processing field function_technology from beginning
+2025-09-08 10:23:26,724 - INFO - Processing field function_marketing from beginning
+2025-09-08 10:23:26,761 - INFO - Processing field function_others from beginning
+2025-09-08 10:23:26,799 - INFO - Processing field total_india_headcount from beginning
+2025-09-08 10:23:27,261 - ERROR - Final perfect save failed: Row or column values must be at least 1

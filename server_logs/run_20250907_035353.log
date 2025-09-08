@@ -1,0 +1,81 @@
+[2025-09-07 03:53:55] [OUT] GCC Data Extraction System
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] Core Components:
+[2025-09-07 03:53:55] [OUT] - Response optimization engine
+[2025-09-07 03:53:55] [OUT] - Thread management system
+[2025-09-07 03:53:55] [OUT] - Intelligent monitoring service
+[2025-09-07 03:53:55] [OUT] - Performance optimization layer
+[2025-09-07 03:53:55] [OUT] - Browser integration module
+[2025-09-07 03:53:55] [OUT] - Element interaction framework
+[2025-09-07 03:53:55] [OUT] - Error handling system
+[2025-09-07 03:53:55] [OUT] - Advanced response parser
+[2025-09-07 03:53:55] [OUT] - Session management service
+[2025-09-07 03:53:55] [OUT] - Conversation handler
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] Processing Schedule:
+[2025-09-07 03:53:55] [OUT] - Global GCC Units: Completed
+[2025-09-07 03:53:55] [OUT] - Global GCC Locations: From Bizmatics
+[2025-09-07 03:53:55] [OUT] - Global GCC Headcount: Full scan
+[2025-09-07 03:53:55] [OUT] - India GCC Units: Full scan
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] File System: Auto-generation enabled
+[2025-09-07 03:53:55] [OUT] ================================================================================
+[2025-09-07 03:53:55] [OUT] Found existing solutions.xlsx
+[2025-09-07 03:53:55] [OUT] 2025-09-07 03:53:55,362 - INFO - Final Perfect GCC database initialized
+[2025-09-07 03:53:55] [OUT] 2025-09-07 03:53:55,363 - INFO - FINAL PERFECT GCC EXTRACTOR INITIALIZED - Session: FINAL_PERFECT_GCC_20250907_035355_2FA5AE8B
+[2025-09-07 03:53:55] [OUT] Initializing GCC Data Extraction
+[2025-09-07 03:53:55] [OUT] Configuration:
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] Processing Fields in Order:
+[2025-09-07 03:53:55] [OUT] 1. Basic Information:
+[2025-09-07 03:53:55] [OUT]    - Industries
+[2025-09-07 03:53:55] [OUT]    - Revenue
+[2025-09-07 03:53:55] [OUT]    - GBS Status
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] 2. Global GCC Information:
+[2025-09-07 03:53:55] [OUT]    - Global GCC Units
+[2025-09-07 03:53:55] [OUT]    - Global GCC Locations
+[2025-09-07 03:53:55] [OUT]    - Global GCC Headcount
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] 3. India GCC Information:
+[2025-09-07 03:53:55] [OUT]    - Total GCC Units in India
+[2025-09-07 03:53:55] [OUT]    - GCC Locations in India
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] 4. City-wise Presence:
+[2025-09-07 03:53:55] [OUT]    - Bangalore
+[2025-09-07 03:53:55] [OUT]    - Hyderabad
+[2025-09-07 03:53:55] [OUT]    - Pune
+[2025-09-07 03:53:55] [OUT]    - Chennai
+[2025-09-07 03:53:55] [OUT]    - Mumbai
+[2025-09-07 03:53:55] [OUT]    - Delhi NCR
+[2025-09-07 03:53:55] [OUT]    - Other Cities
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] 5. Function Information:
+[2025-09-07 03:53:55] [OUT]    - Total Functions
+[2025-09-07 03:53:55] [OUT]    - GCC Functions Overview
+[2025-09-07 03:53:55] [OUT]    - Function-wise Analysis
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] 6. India Headcount:
+[2025-09-07 03:53:55] [OUT]    - Total GCC Headcount India
+[2025-09-07 03:53:55] [OUT] - Optimized response handling
+[2025-09-07 03:53:55] [OUT] - Automated thread management
+[2025-09-07 03:53:55] [OUT] - Enhanced response monitoring
+[2025-09-07 03:53:55] [OUT] - Browser compatibility verified
+[2025-09-07 03:53:55] [OUT] - Element interaction optimized
+[2025-09-07 03:53:55] [OUT] - Error handling configured
+[2025-09-07 03:53:55] [OUT] - Session persistence enabled
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] Processing Fields:
+[2025-09-07 03:53:55] [OUT] - Global GCC Units: Complete
+[2025-09-07 03:53:55] [OUT] - Global GCC Locations: Starting from Bizmatics
+[2025-09-07 03:53:55] [OUT] - Global GCC Headcount: Full scan
+[2025-09-07 03:53:55] [OUT] - India GCC Units: Full scan
+[2025-09-07 03:53:55] [OUT] 
+[2025-09-07 03:53:55] [OUT] System Status:
+[2025-09-07 03:53:55] [OUT] - Chrome debug session active
+[2025-09-07 03:53:55] [OUT] - Data normalization enabled
+[2025-09-07 03:53:55] [OUT] - URL linking configured
+[2025-09-07 03:53:55] [OUT] - SSON integration active
+[2025-09-07 03:53:55] [OUT] Session ID: FINAL_PERFECT_GCC_20250907_035355_2FA5AE8B
+[2025-09-07 03:53:55] [OUT] ================================================================================
+[2025-09-07 03:53:55] [OUT] 2025-09-07 03:53:55,363 - INFO - Initializing Chrome debug session connection...

@@ -1,0 +1,111 @@
+[2025-09-07 18:48:42] [OUT] GCC Data Extraction System
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] Core Components:
+[2025-09-07 18:48:42] [OUT] - Response optimization engine
+[2025-09-07 18:48:42] [OUT] - Thread management system
+[2025-09-07 18:48:42] [OUT] - Intelligent monitoring service
+[2025-09-07 18:48:42] [OUT] - Performance optimization layer
+[2025-09-07 18:48:42] [OUT] - Browser integration module
+[2025-09-07 18:48:42] [OUT] - Element interaction framework
+[2025-09-07 18:48:42] [OUT] - Error handling system
+[2025-09-07 18:48:42] [OUT] - Advanced response parser
+[2025-09-07 18:48:42] [OUT] - Session management service
+[2025-09-07 18:48:42] [OUT] - Conversation handler
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] Processing Schedule:
+[2025-09-07 18:48:42] [OUT] - Global GCC Units: Completed
+[2025-09-07 18:48:42] [OUT] - Global GCC Locations: From Bizmatics
+[2025-09-07 18:48:42] [OUT] - Global GCC Headcount: Full scan
+[2025-09-07 18:48:42] [OUT] - India GCC Units: Full scan
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] File System: Auto-generation enabled
+[2025-09-07 18:48:42] [OUT] ================================================================================
+[2025-09-07 18:48:42] [OUT] Creating solutions.xlsx from template.xlsx
+[2025-09-07 18:48:42] [OUT] solutions.xlsx created successfully
+[2025-09-07 18:48:42] [OUT] 2025-09-07 18:48:42,456 - INFO - Final Perfect GCC database initialized
+[2025-09-07 18:48:42] [OUT] 2025-09-07 18:48:42,458 - INFO - FINAL PERFECT GCC EXTRACTOR INITIALIZED - Session: FINAL_PERFECT_GCC_20250907_184842_2439CD15
+[2025-09-07 18:48:42] [OUT] Initializing GCC Data Extraction
+[2025-09-07 18:48:42] [OUT] Configuration:
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] Processing Fields in Order:
+[2025-09-07 18:48:42] [OUT] 1. Basic Information:
+[2025-09-07 18:48:42] [OUT]    - Industries
+[2025-09-07 18:48:42] [OUT]    - Revenue
+[2025-09-07 18:48:42] [OUT]    - GBS Status
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] 2. Global GCC Information:
+[2025-09-07 18:48:42] [OUT]    - Global GCC Units
+[2025-09-07 18:48:42] [OUT]    - Global GCC Locations
+[2025-09-07 18:48:42] [OUT]    - Global GCC Headcount
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] 3. India GCC Information:
+[2025-09-07 18:48:42] [OUT]    - Total GCC Units in India
+[2025-09-07 18:48:42] [OUT]    - GCC Locations in India
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] 4. City-wise Presence:
+[2025-09-07 18:48:42] [OUT]    - Bangalore
+[2025-09-07 18:48:42] [OUT]    - Hyderabad
+[2025-09-07 18:48:42] [OUT]    - Pune
+[2025-09-07 18:48:42] [OUT]    - Chennai
+[2025-09-07 18:48:42] [OUT]    - Mumbai
+[2025-09-07 18:48:42] [OUT]    - Delhi NCR
+[2025-09-07 18:48:42] [OUT]    - Other Cities
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] 5. Function Information:
+[2025-09-07 18:48:42] [OUT]    - Total Functions
+[2025-09-07 18:48:42] [OUT]    - GCC Functions Overview
+[2025-09-07 18:48:42] [OUT]    - Function-wise Analysis
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] 6. India Headcount:
+[2025-09-07 18:48:42] [OUT]    - Total GCC Headcount India
+[2025-09-07 18:48:42] [OUT] - Optimized response handling
+[2025-09-07 18:48:42] [OUT] - Automated thread management
+[2025-09-07 18:48:42] [OUT] - Enhanced response monitoring
+[2025-09-07 18:48:42] [OUT] - Browser compatibility verified
+[2025-09-07 18:48:42] [OUT] - Element interaction optimized
+[2025-09-07 18:48:42] [OUT] - Error handling configured
+[2025-09-07 18:48:42] [OUT] - Session persistence enabled
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] Processing Fields:
+[2025-09-07 18:48:42] [OUT] - Global GCC Units: Complete
+[2025-09-07 18:48:42] [OUT] - Global GCC Locations: Starting from Bizmatics
+[2025-09-07 18:48:42] [OUT] - Global GCC Headcount: Full scan
+[2025-09-07 18:48:42] [OUT] - India GCC Units: Full scan
+[2025-09-07 18:48:42] [OUT] 
+[2025-09-07 18:48:42] [OUT] System Status:
+[2025-09-07 18:48:42] [OUT] - Chrome debug session active
+[2025-09-07 18:48:42] [OUT] - Data normalization enabled
+[2025-09-07 18:48:42] [OUT] - URL linking configured
+[2025-09-07 18:48:42] [OUT] - SSON integration active
+[2025-09-07 18:48:42] [OUT] Session ID: FINAL_PERFECT_GCC_20250907_184842_2439CD15
+[2025-09-07 18:48:42] [OUT] ================================================================================
+[2025-09-07 18:48:42] [OUT] 2025-09-07 18:48:42,459 - INFO - Initializing Chrome debug session connection...
+[2025-09-07 18:49:47] [OUT] 2025-09-07 18:49:47,425 - ERROR - Connection initialization failed: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+[2025-09-07 18:49:47] [OUT] from chrome not reachable
+[2025-09-07 18:49:47] [OUT] Stacktrace:
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705ae3d85+79397]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705ae3de0+79488]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff70588bf2c]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff70587d1e1]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff7058cfd52]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff7058c4b19]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff705918bde]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff705918370]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff70590af73]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff7058d41b1]
+[2025-09-07 18:49:47] [OUT] 	(No symbol) [0x0x7ff7058d4f43]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705dae1ed+3005069]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705da831d+2980797]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705dc7e0d+3110573]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705afd6de+184190]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705b0516f+215567]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705aec974+115220]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705aecb29+115657]
+[2025-09-07 18:49:47] [OUT] 	GetHandleVerifier [0x0x7ff705ad3268+11016]
+[2025-09-07 18:49:47] [OUT] 	BaseThreadInitThunk [0x0x7ffc7ec2e8d7+23]
+[2025-09-07 18:49:47] [OUT] 	RtlUserThreadStart [0x0x7ffc8047c34c+44]
+[2025-09-07 18:49:47] [OUT] 
+[2025-09-07 18:49:51] [OUT] CRITICAL: Could not connect to Chrome debug session
+[2025-09-07 18:49:51] [OUT] Please ensure Chrome is running with: chrome --remote-debugging-port=9222
+[2025-09-07 18:49:51] [OUT] 
+[2025-09-07 18:49:51] [OUT] Issues encountered - check logs for details

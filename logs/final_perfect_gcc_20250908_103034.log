@@ -1,0 +1,4 @@
+2025-09-08 10:30:35,009 - INFO - Final Perfect GCC database initialized
+2025-09-08 10:30:35,010 - INFO - FINAL PERFECT GCC EXTRACTOR INITIALIZED - Session: FINAL_PERFECT_GCC_20250908_103035_B79621BB
+2025-09-08 10:30:35,010 - INFO - Initializing Chrome debug session connection...
+2025-09-08 10:30:55,200 - ERROR - DevTools endpoint not reachable at http://127.0.0.1:9222/json/version
